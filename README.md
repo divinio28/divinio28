@@ -5,7 +5,7 @@
 I'm an IT professional passionate about building modern digital solutions, scalable applications, and innovative technologies.
 
 - 💻 **Development:** Full Stack Web Development, Mobile App Development.
-- 🚀 **Technologies:** React, Next.js, TypeScript, Python, FastAPI, Flutter.
+- 🚀 **Technologies:** React, Next.js, TypeScript, Python, FastAPI, Flutter. rust
 - ☁️ **DevOps & Cloud:** Server Administration, Deployment, Automation, Infrastructure.
 - 🤖 **Artificial Intelligence:** Exploring AI integration and intelligent solutions.
 - 🌱 **Currently learning:** Advanced software architecture, system administration, networking, and cybersecurity.
